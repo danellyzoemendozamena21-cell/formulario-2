@@ -1,0 +1,54 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Faculty+Glyphic&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200px;
+    font-style: normal;
+    font-size: 20px;
+    background-color: #cac1e0;
+    align-items: center;
+    justify-content: center;
+    margin-left: 500px;
+}
+
+.Title {
+    font-family: 'Playfair Display', serif;
+    font-size: 46px;
+    color: #4a3c8c;
+    text-align: center; /* alineación de texto*/
+    margin: 10px;
+    margin-left: -480px; 
+    margin-top: 30px;
+    
+}
+
+/*estilos para el contenedor del formulario*/
+
+.Form-Students {
+    background-color: #9a8bdb;
+    margin: 80px;
+    padding: 20px;
+    border-radius: 20px;
+    width: 650px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.Form-Students input {
+    height: 30px;
+    width: auto;
+    border-color: rgb(200, 170, 202);
+    outline: none;
+}
+
+.Form-Students button {
+   width: auto;
+    height: 50px;
+    background-color: #cac1e0;
+    border-radius: 10px;
+    border: none;
+    color: #4a3c8c;
+}
